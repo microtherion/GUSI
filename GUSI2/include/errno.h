@@ -23,7 +23,7 @@
 
 #include <sys/errno.h>
 
-#if defined(__cplusplus) && defined(_MSL_USING_NAMESPACE)
+#if defined(__cplusplus) && defined(_MSL_USING_NAMESPACE) && (__MSL__ < 0x5000)
 	using namespace std;
 #endif
 
