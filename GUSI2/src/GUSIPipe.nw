@@ -5,6 +5,9 @@
 % Language	:	C++
 % 
 % $Log$
+% Revision 1.1  1996/11/24  12:52:08  neeri
+% Added GUSIPipeSockets
+%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \documentstyle[noweb]{article}
@@ -55,7 +58,7 @@ void	SetPeer(GUSIPipeSocket * peer);
 \subsection{Implementation of [[GUSIPipeSocket]]}
 
 <<Privatissima of [[GUSIPipeSocket]]>>=
-GUSIRingBuffer 	fBuffer;
+GUSIRingBuffer 		fBuffer;
 Boolean				fWriteShutdown;
 Boolean				fBlocking;
 GUSIPipeSocket *	fPeer;
