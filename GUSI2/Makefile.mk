@@ -6,6 +6,9 @@
 #	Author	:	Matthias Neeracher		Language	:	dmake
 #	
 #	$Log$
+#	Revision 1.3  1998/02/11 12:57:08  neeri
+#	PowerPC Build
+#
 #	Revision 1.2  1996/12/16 02:10:00  neeri
 #	Simplified
 #
@@ -17,7 +20,7 @@
 #######################################################################
 # Build rules
 #
-all source lib .PHONY	: ":src:Makefile.mk"
+source lib .PHONY	: ":src:Makefile.mk"
 	Directory :src
 		Set OldEcho {Echo}
 		Set Echo 0
@@ -25,11 +28,15 @@ all source lib .PHONY	: ":src:Makefile.mk"
 		Set Echo {OldEcho}
 	Directory ::
 
+lib: source
+all: source lib
+
 tests .PHONY : lib ":test:Makefile.mk"
 	Directory :test
 		Set OldEcho {Echo}
 		Set Echo 0
-		BuildProgram $@ 
+		BuildProgram source
+		BuildProgram tests
 		Set Echo {OldEcho}
 	Directory ::
 
