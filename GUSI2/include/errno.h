@@ -15,7 +15,12 @@
 #ifndef _ERRNO_H
 #define _ERRNO_H
 
+#ifdef __MWERKS__
 #include <cerrno>
+#else
+#include <mpw/errno.h>
+#endif
+
 #include <sys/errno.h>
 
 #if defined(__cplusplus) && defined(_MSL_USING_NAMESPACE)
