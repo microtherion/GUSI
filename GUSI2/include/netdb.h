@@ -122,6 +122,8 @@ struct servent	*getservbyport __P((int, const char *));
 struct servent	*getservent __P((void));
 void		herror __P((const char *));
 char		*hstrerror __P((int));
+void		setprotoent __P((int));
+void		setservent __P((int));
 __END_DECLS
 
 #endif /* !_NETDB_H_ */
