@@ -16,6 +16,7 @@
 #define _ERRNO_H
 
 #include <cerrno>
+#include <sys/errno.h>
 
 #if defined(__cplusplus) && defined(_MSL_USING_NAMESPACE)
 	using namespace std;
