@@ -6,6 +6,9 @@
 #	Author	:	Matthias Neeracher		Language	:	dmake
 #	
 #	$Log$
+#	Revision 1.6  1999/04/29 05:35:35  neeri
+#	Fix fake Dcon support
+#	
 #	Revision 1.5  1999/02/25 03:31:54  neeri
 #	Generate simple DCon header
 #	
@@ -28,7 +31,7 @@
 #
 all: lib
 
-source lib lib-68k lib-ppc .PHONY	: ":src:Makefile.mk"
+source lib lib-68k lib-ppc liber .PHONY	: ":src:Makefile.mk"
 	Directory :src
 		Set OldEcho {Echo}
 		Set Echo 0
