@@ -6,6 +6,9 @@
 #	Author	:	Matthias Neeracher		Language	:	dmake
 #	
 #	$Log$
+#	Revision 1.7  1999/08/26 05:48:44  neeri
+#	Getting ready for 2.0b8
+#	
 #	Revision 1.6  1999/04/29 05:35:35  neeri
 #	Fix fake Dcon support
 #	
@@ -41,6 +44,11 @@ source lib lib-68k lib-ppc liber .PHONY	: ":src:Makefile.mk"
 
 lib lib-68k lib-ppc: source DCon
 
+manual .PHONY : 
+	Directory :doc:pod
+		pod2ps -c GUSI.cmd
+	Directory :::
+	
 tests .PHONY : lib ":test:Makefile.mk"
 	Directory :test
 		Set OldEcho {Echo}
